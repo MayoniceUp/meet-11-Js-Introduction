@@ -44,3 +44,9 @@ console.log(Putu / 3)
 console.log(Kadek / 3)
 
 console.log(Budi + Ahmad + Dani + Putu + Kadek / 5)
+
+var cleave = new Cleave('.input-element', {
+    date: true,
+    delimiter: '-',
+    datePattern: ['Y', 'm', 'd']
+});
